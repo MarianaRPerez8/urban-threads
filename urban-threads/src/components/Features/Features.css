@@ -1,0 +1,45 @@
+.features {
+  background-color: var(--color-bg-light);
+  padding: 5rem 2rem;
+}
+
+.features__container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  text-align: center;
+  max-width: 220px;
+}
+
+.feature-card__icon {
+  width: 60px;
+  height: 60px;
+  background-color: var(--color-bg-dark);
+  color: var(--color-accent);
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.2rem;
+}
+
+.feature-card__title {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--color-text-dark);
+  margin-bottom: 0.75rem;
+}
+
+.feature-card__description {
+  font-size: 0.875rem;
+  color: #666;
+  line-height: 1.6;
+}
